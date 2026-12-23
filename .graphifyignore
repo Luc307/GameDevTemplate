@@ -1,0 +1,4 @@
+.agents/
+dist/
+test-results/
+playwright-report/
