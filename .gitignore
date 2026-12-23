@@ -1,4 +1,5 @@
 /graphify-out/
+/.graphify-venv/
 /node_modules/
 /dist/
 /test-results/

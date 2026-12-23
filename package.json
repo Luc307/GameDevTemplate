@@ -2,6 +2,8 @@
   "name": "gamedev-template",
   "version": "0.1.0",
   "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "predev": "npm run setup",
     "test": "playwright test",
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
